@@ -16,7 +16,7 @@
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "react-leaflet": "^5.0.0",
-        "swiper": "^14.4.0",
+        "swiper": "^14.5.0",
         "tailwind-merge": "^3.7.1",
       },
       "devDependencies": {
@@ -775,7 +775,7 @@
 
     "supports-preserve-symlinks-flag": ["supports-preserve-symlinks-flag@1.0.0", "", {}, "sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w=="],
 
-    "swiper": ["swiper@14.4.0", "", {}, "sha512-6axnAuBsttFJe0gwsM5tT203/Bts0vcI+FwIX6dqFE4pUFVW6qrdRprNFQVxOYMW7V0S6A/KIqJ6JaPpNN2MCw=="],
+    "swiper": ["swiper@14.5.0", "", {}, "sha512-d4fR/Dj27KfLksSpz9/Ji2PdZJZZPTLBP83vZGHfJEDuWBt8EPXMpy9aM7KEEE+oSWR7T2i7lfrgJMdaox8WSg=="],
 
     "tailwind-merge": ["tailwind-merge@3.7.1", "", {}, "sha512-v7y4BV4FUlO8exj/4M5UXKeoowDiuugVUg3tkMNIyOUCOHy5xp8+5aWQeXCtZ2491sUV1YPsVeM9EveZ6/xuZQ=="],
 
