@@ -14,7 +14,8 @@ extra_instructions = """\
 Repository rules. Check every rule in each area the diff touches. A changed line that breaks one is a finding, even when the code runs.
 
 Static export (`src/app/`, `next.config.ts`):
-- The site is a static export (`output: 'export'`): flag a route handler, middleware, server action, `cookies()` or `headers()`, and a dynamic segment without `generateStaticParams`.
+- The site is a static export (`output: 'export'`): flag middleware, a server action, `cookies()` or `headers()`, and a dynamic segment without `generateStaticParams`.
+- A route handler is allowed only when the build renders it to a file: it exports only `GET`, sets `dynamic = 'force-static'`, and does not read the request. Flag any other route handler.
 - French pages live in `(home)/` and wrap the `[lang]/` page; English and Spanish come from `[lang]/`. A new `[lang]/` page has its `(home)/` wrapper.
 - Time-dependent output starts from `process.env.BUILD_TIME` and reads the clock only after mount, as `[lang]/page.tsx` does.
 - Leaflet maps load through `next/dynamic` with `ssr: false`.
