@@ -108,8 +108,15 @@ export const milongaDates: MilongaDate[] = [
     ],
   },
   {
-    starts: new Date(2027, 0, 3, 19, 30, 0),
-    ends: new Date(2027, 0, 4, 1, 30, 0),
+    starts: new Date(2027, 0, 3, 18, 0, 0),
+    ends: new Date(2027, 0, 3, 23, 30, 0),
+    images: [
+      {
+        src: '/img/milongas/milonga-2027-01-03.jpg',
+        width: 1599,
+        height: 1381,
+      },
+    ],
   },
   {
     starts: new Date(2027, 1, 6, 19, 30, 0),
